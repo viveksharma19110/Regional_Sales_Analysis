@@ -42,5 +42,3 @@ The interactive dashboard includes three sections:
 - Introduce seasonal promotions.
 - Focus on high-value customers and margin improvement.
 
-- **Portfolio:** [Website](https://vivekkumarsharma.vercel.app/)
-- **Email:** viveksharma19110@gmail.com
